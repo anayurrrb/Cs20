@@ -10,14 +10,14 @@ public class Rectangle
 		width = 1;		
 	}
 	
-	//Overloading the default constructor method
+	
 	public Rectangle(double l, double w)
 	{
 		length = l;
 		width = w;
 	}
 	
-	//Modifier methods start with set
+
 	public void setLength(double newL)
 	{
 		length = newL;
@@ -28,7 +28,7 @@ public class Rectangle
 		width = newW;
 	}
 	
-	//Accessor methods start with get
+	
 	public double getLength()
 	{
 		return length;
